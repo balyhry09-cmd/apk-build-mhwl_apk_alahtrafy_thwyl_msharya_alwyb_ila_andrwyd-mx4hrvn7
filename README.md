@@ -1,0 +1,2 @@
+# apk-build-mhwl_apk_alahtrafy_thwyl_msharya_alwyb_ila_andrwyd-mx4hrvn7
+Temporary Capacitor Android APK Build Repository
